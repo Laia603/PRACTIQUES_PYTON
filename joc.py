@@ -4,9 +4,6 @@ import time
 
 ranking = []
 
-# ==========================
-# FUNCIONES
-# ==========================
 
 def calcular_puntos(intentos, segundos):
     puntos = 200 - (intentos * 10) - int(segundos)
@@ -18,7 +15,7 @@ def calcular_puntos(intentos, segundos):
 
 
 def mostrar_ranking():
-    print("\n===== RANKING =====")
+    print("\n RANKING ")
 
     if len(ranking) == 0:
         print("Todavía no hay puntuaciones.")
@@ -234,15 +231,11 @@ def modo_inverso():
             maximo = intento_maquina - 1
 
 
-# ==========================
 # MENU PRINCIPAL
-# ==========================
 
 while True:
 
-    print("\n======================")
     print(" ADIVINA EL NÚMERO ")
-    print("======================")
     print("1. Un jugador")
     print("2. Dos jugadores")
     print("3. Contrarreloj")
